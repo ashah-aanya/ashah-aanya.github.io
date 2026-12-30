@@ -138,10 +138,10 @@ section{padding:60px 0; border-bottom:1px solid var(--line)}
 /* ---- Featured projects: a bulletin board of six taped cards ----
    A fixed 3x2 grid (2 columns on tablets, 1 on phones), no scrolling. Cards in
    a row share a height, and every card repeats the same skeleton: a top line
-   (date + logo), title, role, bullets, and a foot (tags or links) pinned to the
+   (label or logo, where there is one), title, role, bullets, and a foot (tags or links) pinned to the
    bottom. Variety comes from what each card is made of:
      .pin            taped card
-     .pin.roster     index card listing several roles (Fall 2026 at Illinois)
+     .pin.roster     index card listing several roles (at Illinois)
      .pin.polaroid   photo print with the description on its white margin
      .pin.pass       event pass on a lanyard */
 #work{padding-top:0; padding-bottom:0}
